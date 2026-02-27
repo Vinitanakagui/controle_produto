@@ -1,0 +1,25 @@
+NOME: BANANA 
+VALOR: 3.0 
+QUANTIDADE: 30 
+TOTAL: 90.0 
+-------------------------
+NOME: SUCO 
+VALOR: 10.0 
+QUANTIDADE: 120 
+TOTAL: 1200.0 
+-------------------------
+NOME: IOGURTE 
+VALOR: 15.0 
+QUANTIDADE: 300 
+TOTAL: 4500.0 
+-------------------------
+NOME: LEITE INTEGRAL 
+VALOR: 4.0 
+QUANTIDADE: 300 
+TOTAL: 1200.0 
+-------------------------
+NOME: ARROZ 
+VALOR: 10.0 
+QUANTIDADE: 300 
+TOTAL: 3000.0 
+-------------------------
